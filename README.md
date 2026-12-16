@@ -70,35 +70,79 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "url": "https://example.com/...",
+  "query": "London",
+  "url": "https://www.zoopla.co.uk/for-sale/property/london/?pn=1",
   "listing_type": "sale",
-  "total_results": 0,
+  "page": 1,
+  "total_results": 50000,
   "results": [
     {
-      "property_id": "1234567890",
-      "url": "https://example.com/...",
+      "property_id": "74642685",
+      "url": "https://www.zoopla.co.uk/for-sale/details/74642685/",
       "price": {
-        "amount": 0.0,
-        "currency": "USD",
-        "display_price": "string",
-        "price_qualifier": "string"
+        "amount": 269950,
+        "currency": "GBP",
+        "display_price": "£269,950",
+        "price_qualifier": null
       },
-      "bedrooms": 0,
-      "bathrooms": 0,
-      "receptions": 0,
-      "property_type": "string",
-      "address": "string",
-      "summary": "string",
-      "main_image": "string",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "receptions": 1,
+      "property_type": null,
+      "address": "Memorial Close, Heston TW5",
+      "summary": "Offered to the market with no onward chain and benefiting from an exceptionally long lease of approximately 940 years, this ...",
+      "main_image": "https://lid.zoocdn.com/645/430/3f3ce5ebe066124f43053b73a8c41c79afe45889.jpg:p",
       "agent": {
-        "branch_name": "string",
-        "logo_url": "https://example.com/..."
+        "branch_name": "DBK Estate Agents - Heston",
+        "logo_url": "https://st.zoocdn.com/zoopla_static_agent_logo_(628196).png"
       },
-      "added_or_reduced": "string"
+      "added_or_reduced": "Listed on 30th Oct 2026"
+    },
+    {
+      "property_id": "71705677",
+      "url": "https://www.zoopla.co.uk/for-sale/details/71705677/",
+      "price": {
+        "amount": 290000,
+        "currency": "GBP",
+        "display_price": "£290,000",
+        "price_qualifier": null
+      },
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "receptions": 1,
+      "property_type": null,
+      "address": "Ashburton Road, Croydon CR0",
+      "summary": "Lovely two bedroom ground floor maisonette in this purpose built block just a short walk from Addiscombe High Street and tram ...",
+      "main_image": "https://lid.zoocdn.com/645/430/d0c9e5426d725dfa1097ea36a7f44a67417d9469.jpg:p",
+      "agent": {
+        "branch_name": "Streets Ahead - Croydon",
+        "logo_url": "https://st.zoocdn.com/zoopla_static_agent_logo_(773845).png"
+      },
+      "added_or_reduced": "Listed on 3rd Nov 2025"
+    },
+    {
+      "property_id": "73361426",
+      "url": "https://www.zoopla.co.uk/for-sale/details/73361426/",
+      "price": {
+        "amount": 455000,
+        "currency": "GBP",
+        "display_price": "£455,000",
+        "price_qualifier": null
+      },
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "receptions": 1,
+      "property_type": null,
+      "address": "Rendel House, 20 Goodluck Hope, London E14",
+      "summary": "Positioned on the third floor of the sought after Goodluck Hope development, this immaculate west facing apartment offers a ...",
+      "main_image": "https://lid.zoocdn.com/645/430/e97d5660e2e0dfdf38ff6b1fdeb1833ba1e32371.jpg:p",
+      "agent": {
+        "branch_name": "JOHNS&CO - Canning Town",
+        "logo_url": "https://st.zoocdn.com/zoopla_static_agent_logo_(505166).png"
+      },
+      "added_or_reduced": "Listed on 3rd Jun 2026"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -143,90 +187,117 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "target": "string",
-  "url": "https://example.com/...",
-  "property_id": "1234567890",
-  "title": "string",
-  "property_type": "string",
-  "description": "string",
-  "key_features": [
-    "string"
-  ],
+  "target": "https://www.zoopla.co.uk/for-sale/details/74642685/",
+  "url": "https://www.zoopla.co.uk/for-sale/details/74642685/",
+  "property_id": "74642685",
+  "title": "2 bed flat for sale Memorial Close, Heston TW5",
+  "property_type": "Flat",
+  "description": "No Onward Chain + Approx. 940 Years Lease\n\nSecond Floor Apartment - Circa 670 Sq.Ft\n\nTwo Double Bedrooms (Principle Bedroom with Fitted Wardrobes)\n\nL Shaped Reception Room\n\nWell Proportioned Separate Kitchen\n\nFamily Bathroom\n\nInternal Storage Solutions\n\nGarage in Block + On Street Parking\n\nCommunal Gardens\n\nPart Triple Glazed Windows + Gas Central Heating\n\nOffered to the market with no onward…",
+  "key_features": [],
   "address": {
-    "display_address": "string",
-    "outcode": "string",
-    "incode": "string",
-    "latitude": 0.0,
-    "longitude": 0.0
+    "display_address": "Memorial Close, Heston TW5",
+    "outcode": "TW5",
+    "incode": null,
+    "latitude": 51.485733,
+    "longitude": -0.377725
   },
   "pricing": {
-    "amount": 0.0,
+    "amount": 269950,
     "currency": "GBP",
-    "display_price": "string",
-    "price_qualifier": "string",
-    "price_per_sqft": "string"
+    "display_price": "£269,950",
+    "price_qualifier": null,
+    "price_per_sqft": "£403/sq. ft"
   },
   "specs": {
-    "bedrooms": 0,
-    "bathrooms": 0,
-    "receptions": 0,
-    "floor_area": "string"
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "receptions": 1,
+    "floor_area": "670 sq. ft"
   },
   "regional_property": {
-    "tenure": "string",
-    "lease_years_remaining": 0,
-    "council_tax_band": "string",
-    "epc_rating": "string",
-    "service_charge": "string",
-    "ground_rent": "string"
+    "tenure": "Leasehold (940 years)",
+    "lease_years_remaining": 940,
+    "council_tax_band": "C",
+    "epc_rating": "D",
+    "service_charge": "£1,638 per year",
+    "ground_rent": "Ask agent"
   },
   "images": [
-    "https://example.com/..."
+    "https://lid.zoocdn.com/u/480/360/3f3ce5ebe066124f43053b73a8c41c79afe45889.jpg:p",
+    "https://lid.zoocdn.com/u/1024/768/3f3ce5ebe066124f43053b73a8c41c79afe45889.jpg:p",
+    "https://lid.zoocdn.com/u/480/360/3f3ce5ebe066124f43053b73a8c41c79afe45889.jpg",
+    "https://lid.zoocdn.com/u/1024/768/3f3ce5ebe066124f43053b73a8c41c79afe45889.jpg",
+    "https://lid.zoocdn.com/u/480/360/1d3b85764519acd5af23cce1a1b4d752d8d09c92.jpg:p"
   ],
-  "floorplans": [
-    "https://example.com/..."
-  ],
+  "floorplans": [],
   "nearest_stations": [
     {
-      "name": "string",
-      "distance_miles": 0.0,
+      "name": "Hounslow West",
+      "distance_miles": 0.9,
       "types": [
-        "string"
+        "Train Station"
+      ]
+    },
+    {
+      "name": "Hounslow Central",
+      "distance_miles": 1.1,
+      "types": [
+        "Train Station"
+      ]
+    },
+    {
+      "name": "Osterley",
+      "distance_miles": 1.1,
+      "types": [
+        "Train Station"
       ]
     }
   ],
   "neighbourhood": {
     "assigned_schools": [
       {
-        "name": "string",
-        "distance_miles": 0.0,
-        "type": "string",
-        "phase": "string",
-        "gender": "string",
-        "rating": "string",
-        "rating_body": "string"
+        "name": "Tarbiyyah Secondary School for Boys",
+        "distance_miles": 0.11,
+        "type": "Independent",
+        "phase": "Other independent school",
+        "gender": "Boys",
+        "rating": "No Rating Available",
+        "rating_body": "OFSTED"
+      },
+      {
+        "name": "Tarbiyyah Primary School",
+        "distance_miles": 0.11,
+        "type": "Independent",
+        "phase": "Other independent school",
+        "gender": "Mixed",
+        "rating": "Good",
+        "rating_body": "OFSTED"
       }
     ],
-    "shopping_and_markets": [
-      "string"
-    ],
+    "shopping_and_markets": [],
     "transport_links": [
       {
-        "name": "string",
-        "distance_miles": 0.0,
+        "name": "Hounslow West",
+        "distance_miles": 0.9,
         "types": [
-          "string"
+          "Train Station"
+        ]
+      },
+      {
+        "name": "Hounslow Central",
+        "distance_miles": 1.1,
+        "types": [
+          "Train Station"
         ]
       }
     ]
   },
   "agent": {
-    "branch_name": "string",
-    "branch_url": "https://example.com/...",
-    "logo_url": "https://example.com/...",
-    "phone": "string"
+    "branch_name": "DBK Estate Agents - Heston",
+    "branch_url": "https://www.zoopla.co.uk/find-agents/branch/dbk-estate-agents-heston-heston-30996/",
+    "logo_url": "https://st.zoocdn.com/zoopla_static_agent_logo_(628196).png",
+    "phone": null
   },
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
