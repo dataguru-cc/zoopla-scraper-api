@@ -1,8 +1,8 @@
 """Zoopla scraper API: DataGuru Python SDK example.
 
 Runs DataGuru's Zoopla APIs and prints the JSON they return:
-  - Zoopla UK Property Search: $0.0012 per successful request ($1.20 per 1,000)
-  - Zoopla Property Details: $0.0022 per successful request ($2.20 per 1,000)
+  - Zoopla UK Property Search: $0.0018 per successful request ($1.80 per 1,000)
+  - Zoopla Property Details: $0.0018 per successful request ($1.80 per 1,000)
 
 Setup:
     pip install -r requirements.txt

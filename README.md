@@ -2,14 +2,14 @@
 
 Scrape Zoopla with a JSON API. This repo has working Python examples for DataGuru's Zoopla scraper APIs: Zoopla UK Property Search and Zoopla Property Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0018 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Zoopla APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Zoopla UK Property Search](#zoopla-uk-property-search) | Search residential properties for sale or to rent across the UK on Zoopla. | $0.0012 | [https://dataguru.cc/apis/zoopla-search/](https://dataguru.cc/apis/zoopla-search/) |
-| [Zoopla Property Details](#zoopla-property-details) | Extract UK property details, price, estimates, features, floorplans, and EPC rating on Zoopla. | $0.0022 | [https://dataguru.cc/apis/zoopla-property-details/](https://dataguru.cc/apis/zoopla-property-details/) |
+| [Zoopla UK Property Search](#zoopla-uk-property-search) | Search residential properties for sale or to rent across the UK on Zoopla. | $0.0018 | [https://dataguru.cc/apis/zoopla-search/](https://dataguru.cc/apis/zoopla-search/) |
+| [Zoopla Property Details](#zoopla-property-details) | Extract UK property details, price, estimates, features, floorplans, and EPC rating on Zoopla. | $0.0018 | [https://dataguru.cc/apis/zoopla-property-details/](https://dataguru.cc/apis/zoopla-property-details/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search residential properties for sale or to rent across the UK on Zoopla.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/zoopla/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/zoopla-search/
 - Documentation: https://dataguru.cc/documentation/zoopla-search/
@@ -161,7 +161,7 @@ Values are type placeholders from the API's published schema, not real data.
 Extract UK property details, price, estimates, features, floorplans, and EPC rating on Zoopla.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/zoopla/property-details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/zoopla-property-details/
 - Documentation: https://dataguru.cc/documentation/zoopla-property-details/
