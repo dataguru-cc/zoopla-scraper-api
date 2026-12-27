@@ -45,7 +45,7 @@ Search residential properties for sale or to rent across the UK on Zoopla.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/zoopla/search`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/zoopla-search/
 - Documentation: https://dataguru.cc/documentation/zoopla-search/
 
@@ -162,7 +162,7 @@ Extract UK property details, price, estimates, features, floorplans, and EPC rat
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/zoopla/property-details`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/zoopla-property-details/
 - Documentation: https://dataguru.cc/documentation/zoopla-property-details/
 
